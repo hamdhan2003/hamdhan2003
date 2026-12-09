@@ -6,7 +6,7 @@
 
 <p align="center">
 🚀 Full Stack Developer & AI Engineer <br>
-💻 Software Engineering Student <br>
+💻 AI Engineering Student <br>
 ⚡ Turning ideas into real-world systems with AI-assisted workflows
 </p>
 
